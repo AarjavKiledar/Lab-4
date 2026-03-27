@@ -1,0 +1,19 @@
+# Environments
+.venv/
+venv/
+env/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Output and Models
+output/
+*.pkl
+
+# IDE / OS Files
+.vscode/
+.idea/
+.DS_Store
